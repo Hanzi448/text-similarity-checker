@@ -1,8 +1,8 @@
-# ✨ TEXT SIMILARITY CHECKER ✨
+# TEXT SIMILARITY CHECKER
 
 <div align="center">
 
-### 🔍 LCS-Based Plagiarism Detection System
+### LCS-Based Plagiarism Detection System
 
 **Detect and analyze text similarity using advanced algorithmic techniques**
 
@@ -15,7 +15,7 @@
 
 ---
 
-## 🚀 Overview
+## Overview
 
 The **Text Similarity Checker** is a sophisticated plagiarism detection tool built for **HITMS Algorithm Design & Analysis** coursework. It leverages the **Longest Common Subsequence (LCS)** dynamic programming algorithm to compare two texts and generate a similarity score, ideal for academic integrity checking and content analysis.
 
@@ -28,26 +28,26 @@ The **Text Similarity Checker** is a sophisticated plagiarism detection tool bui
 
 ---
 
-## ⭐ Key Features
+## Key Features
 
-- ✅ **Longest Common Subsequence Algorithm** — Finds the longest sequence of common words between two texts
-- 📊 **DP Table Visualization** — Shows step-by-step algorithm execution (for texts ≤ 10 words each)
-- 🎨 **Word Highlighting** — Common words marked with `[[ ]]` brackets for easy identification
-- 📈 **Similarity Percentage** — Calculated using Dice Coefficient formula
-- 🚨 **Plagiarism Verdict** — Automatic classification (Very Low / Low / Moderate / High)
-- 💾 **Case-Insensitive Matching** — Compares text semantically regardless of capitalization
-- ⚙️ **Interactive CLI** — User-friendly command-line interface for easy text input
+- **Longest Common Subsequence Algorithm** — Finds the longest sequence of common words between two texts
+- **DP Table Visualization** — Shows step-by-step algorithm execution (for texts ≤ 10 words each)
+- **Word Highlighting** — Common words marked with `[[ ]]` brackets for easy identification
+- **Similarity Percentage** — Calculated using Dice Coefficient formula
+- **Plagiarism Verdict** — Automatic classification (Very Low / Low / Moderate / High)
+- **Case-Insensitive Matching** — Compares text semantically regardless of capitalization
+- **Interactive CLI** — User-friendly command-line interface for easy text input
 
 ---
 
-## 🧠 How It Works
+## How It Works
 
 The algorithm operates in 4 main steps:
 
-### 1️⃣ **Tokenization**
+### **Tokenization**
 Input texts are split into individual words and cleaned (punctuation removed)
 
-### 2️⃣ **LCS Table Construction**
+### **LCS Table Construction**
 Dynamic programming builds a table of common subsequences between texts
 
 ```
@@ -59,26 +59,26 @@ DP Table Example:
     big 1       1       1       2
 ```
 
-### 3️⃣ **Backtracking**
+### **Backtracking**
 Reconstructs the actual common words from the DP table
 
-### 4️⃣ **Similarity Calculation**
+### **Similarity Calculation**
 Calculates score using: `(2 × LCS_length) / (len(text1) + len(text2)) × 100`
 
 ---
 
-## 🎯 Similarity Verdicts
+## Similarity Verdicts
 
-| Score Range | Verdict | 🎨 Status |
+| Score Range | Verdict | Status |
 |-------------|---------|-----------|
-| **≥ 80%** | 🚨 HIGH PLAGIARISM DETECTED | Critical |
-| **50% - 79%** | 🔶 MODERATE SIMILARITY — Review Needed | Warning |
-| **20% - 49%** | ⚠️ LOW SIMILARITY — Likely Original | Caution |
-| **< 20%** | ✅ VERY LOW / NO SIMILARITY — Original | Clear |
+| **≥ 80%** | HIGH PLAGIARISM DETECTED | Critical |
+| **50% - 79%** | MODERATE SIMILARITY — Review Needed | Warning |
+| **20% - 49%** | LOW SIMILARITY — Likely Original | Caution |
+| **< 20%** | VERY LOW / NO SIMILARITY — Original | Clear |
 
 ---
 
-## 🛠️ Installation & Setup
+## Installation & Setup
 
 ### Prerequisites
 - Java 8 or higher
@@ -96,7 +96,7 @@ javac TextSimilarityChecker.java
 
 ---
 
-## ▶️ Running the Program
+## Running the Program
 
 ```bash
 # Execute the program
@@ -110,7 +110,7 @@ java TextSimilarityChecker
 
 ---
 
-## 📋 Example Usage
+## Example Usage
 
 ```
 ═════════════════════════════════════════════
@@ -145,7 +145,7 @@ DP Table (rows = Text1 words, cols = Text2 words):
 
 ---
 
-## 💻 Core Functions
+## Core Functions
 
 | Function | Purpose | Complexity |
 |----------|---------|-----------|
@@ -158,7 +158,7 @@ DP Table (rows = Text1 words, cols = Text2 words):
 
 ---
 
-## 📊 Complexity Analysis
+## Complexity Analysis
 
 ### Time Complexity: **O(m × n)**
 Where `m` and `n` are the word counts of the two input texts. The DP table requires filling every cell exactly once.
@@ -168,12 +168,12 @@ Storage required for the `(m+1) × (n+1)` DP table to store LCS lengths.
 
 ---
 
-## 🔧 Technology Stack
+## Technology Stack
 
 ```
-☕ Java 8+           📐 Dynamic Programming
-🔄 LCS Algorithm      💾 Data Structures
-🧮 Algorithm Analysis  🎓 HITMS Course Project
+ Java 8+            Dynamic Programming
+ LCS Algorithm       Data Structures
+ Algorithm Analysis   HITMS Course Project
 ```
 
 ---
@@ -182,37 +182,37 @@ Storage required for the `(m+1) × (n+1)` DP table to store LCS lengths.
 
 | Aspect | Details |
 |--------|---------|
-| 🎓 **Institution** | HITMS |
-| 📚 **Course** | Algorithm Design & Analysis |
-| 🎯 **Purpose** | Plagiarism Detection & Academic Integrity |
-| 🧬 **Algorithm** | Longest Common Subsequence (LCS) |
-| 📈 **Use Case** | Educational Assignments, Content Analysis |
+| **Institution** | HITMS |
+| **Course** | Algorithm Design & Analysis |
+| **Purpose** | Plagiarism Detection & Academic Integrity |
+| **Algorithm** | Longest Common Subsequence (LCS) |
+| **Use Case** | Educational Assignments, Content Analysis |
 
 ---
 
-## ✨ Why Use Text Similarity Checker?
+## Why Use Text Similarity Checker?
 
-### ⚙️ Efficient Algorithm
+### Efficient Algorithm
 Polynomial time complexity with optimal space usage for practical scalability
 
-### 🎯 Academic Integrity
+### Academic Integrity
 Designed specifically for educational institutions to prevent plagiarism
 
-### 📊 Visual Feedback
+### Visual Feedback
 Interactive DP table display and matched word highlighting for better understanding
 
-### 🔍 Detailed Analysis
+### Detailed Analysis
 Comprehensive results including similarity score, verdict, and common sequences
 
-### 🎓 Educational Value
+### Educational Value
 Perfect for learning dynamic programming and algorithm analysis concepts
 
-### 🚀 Easy to Use
+### Easy to Use
 Simple CLI interface with intuitive prompts and clear output formatting
 
 ---
 
-## 📝 Algorithm Walkthrough
+## Algorithm Walkthrough
 
 ### Example: Comparing Two Texts
 
@@ -249,20 +249,20 @@ Verdict: MODERATE SIMILARITY — Review Needed
 
 ---
 
-## 🎓 Learning Outcomes
+## Learning Outcomes
 
 By studying this project, you'll understand:
 
-- ✅ **Dynamic Programming** principles and table construction
-- ✅ **String Matching** algorithms and optimizations
-- ✅ **Backtracking** techniques for solution reconstruction
-- ✅ **Time & Space Tradeoffs** in algorithm design
-- ✅ **Plagiarism Detection** methodologies
-- ✅ **Real-world Applications** of theoretical algorithms
+-  **Dynamic Programming** principles and table construction
+-  **String Matching** algorithms and optimizations
+-  **Backtracking** techniques for solution reconstruction
+-  **Time & Space Tradeoffs** in algorithm design
+-  **Plagiarism Detection** methodologies
+-  **Real-world Applications** of theoretical algorithms
 
 ---
 
-## 📊 Performance Characteristics
+## Performance Characteristics
 
 ### Best Case
 - **Input:** Identical texts or completely different texts
@@ -281,7 +281,7 @@ By studying this project, you'll understand:
 
 ---
 
-## 🔒 Edge Cases Handled
+## Edge Cases Handled
 
 | Edge Case | Handling | Result |
 |-----------|----------|--------|
@@ -293,7 +293,7 @@ By studying this project, you'll understand:
 
 ---
 
-## 💡 Tips for Best Results
+## Tips for Best Results
 
 1. **Clean Input** — Remove unnecessary punctuation for better matching
 2. **Similar Length** — Works best with texts of comparable length
@@ -303,7 +303,7 @@ By studying this project, you'll understand:
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 - [ ] GUI interface for easier interaction
 - [ ] Support for different languages
@@ -315,25 +315,25 @@ By studying this project, you'll understand:
 
 ---
 
-## 📜 License
+## License
 
 This project is licensed under the **MIT License** - see the LICENSE file for details.
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Feel free to:
-- 🐛 Report bugs
-- 💡 Suggest improvements
-- 📚 Add documentation
-- 🧪 Contribute test cases
+-  Report bugs
+-  Suggest improvements
+-  Add documentation
+-  Contribute test cases
 
 ---
 
 <div align="center">
 
-### 🌟 Made with ❤️ for HITMS Algorithm Design & Analysis Course 🌟
+### Made with ❤️ for HITMS Algorithm Design & Analysis Course
 
 **Text Similarity Checker v1.0** — Powered by Dynamic Programming & LCS Algorithm
 
